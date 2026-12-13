@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!--
+  Jenna McArdle — Careers Lab portfolio.
+  Shared styles: css/styles.css · Mobile menu: js/nav.js
+  The header, tabs and footer are identical on every page; if you change one, change them all.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How I Developed This Year | Jenna McArdle</title>
+  <meta name="description" content="Jenna McArdle's academic and professional development this year: Library Skills Programme, Assignment Toolkit, projects and training.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/nav.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a href="index.html" class="logo">Jenna McArdle<span class="mono">// Software Engineering</span></a>
+        <div class="header-actions">
+          <a class="linkedin-link" href="https://www.linkedin.com/in/jenna-mcardle-ise"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg><span>LinkedIn<span class="label-long"> profile</span></span></a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-tabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        </div>
+      </div>
+      <nav class="tabs" id="site-tabs" aria-label="Portfolio sections">
+        <ul>
+          <li><a href="index.html">About Me</a></li>
+          <li><a href="learn-more.html">Learn More</a></li>
+          <li><a href="learned-from-others.html">What I Learned From Others</a></li>
+          <li><a href="professional-industry.html">Professional &amp; Industry Engagement</a></li>
+          <li><a href="beyond-the-classroom.html">Beyond the Classroom</a></li>
+          <li><a href="how-i-developed.html" aria-current="page">How I Developed This Year</a></li>
+          <li><a href="where-next.html">Where Am I Going Next?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <header class="page-head">
+      <div class="container">
+        <p class="eyebrow">// 06 · How I developed this year</p>
+        <h1>How I developed this year</h1>
+        <p>This year I went from never having studied Computer Science to deploying a tested web app on AWS and winning an award at an industry hackathon. The biggest shifts: learning coding fundamentals, and building the professional habits I will bring to my June 2027 placement.</p>
+      </div>
+    </header>
+
+    <section class="block" aria-labelledby="required-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Required evidence</p>
+          <h2 id="required-title">Library Skills Programme &amp; Assignment Toolkit</h2>
+        </div>
+        <!-- The Library Skills Programme and the Assignment Toolkit are ONE programme: the Glucksman Library Assignment Toolkit 2026-27. -->
+        <article class="card required" aria-labelledby="lib-title">
+          <span class="badge">Required evidence</span>
+          <h3 id="lib-title">Glucksman Library Assignment Toolkit 2026–27</h3>
+          <p class="meta">Glucksman Library, University of Limerick · Completed December 2026</p>
+          <p><strong>100% of content completed</strong> (72 of 72 topics) · <strong>89.29%</strong> on the Library Assignment Toolkit Quiz</p>
+          <div class="links">
+            <a href="libraryAssignment.pdf">Toolkit progress report: 100% complete (PDF) →</a>
+            <a href="libraryQuiz.pdf">Quiz result: 89.29% (PDF) →</a>
+          </div>
+          <div class="slan">
+            <div><h4>Situation</h4><p>UL’s Glucksman Library programme on researching, writing and referencing assignments, in six units, followed by a quiz.</p></div>
+            <div><h4>Learning</h4><p>Telling academic from non-academic sources; searching with UL Library Search, databases and Google Scholar; spotting mis- and disinformation; Harvard UL referencing and avoiding plagiarism; and using GenAI with caution.</p></div>
+            <div><h4>Application</h4><p>I will apply Harvard UL referencing to my future assignments, cite my sources declare my use of AI in every assignment.</p></div>
+            <div><h4>Next step</h4><p>Learn a reference manager such as Zotero and find peer-reviewed research in software engineering.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Technical projects &amp; team-based learning</p>
+          <h2 id="projects-title">Things I've built</h2>
+          <p>Here are some of my previous projects, feel free to click the link to the github repo.</p>
+        </div>
+        <div class="grid-2">
+
+          <article class="card">
+            <h3>Astro Recipe Blog</h3>
+            <p class="meta">DevOps Module · September 2026 · Solo</p>
+            <dl>
+              <dt>Situation</dt><dd>A dynamic blog made using the Astro framework used to learn proper DevOps practices eg. testing, CI/CD, Github workflows</dd>
+              <dt>My role</dt><dd>Wrote the unit tests, end-to-end BDD tests and integration tests to enforce PR protection, chose appropriate development methodologies, wrote ADRs when switching from static deployment -> dynamic server side rendering, wrote liveness health probes for my site, deployed site as a docker image and used Amazon ECS and wrote blog pages.</dd>
+              <dt>Learning</dt><dd>Version control using GitHub, npm, Node.js, use of Docker images, AWS Services: (S3, ECR, ECS, Cloud Formation, Cloudwatch, EC2, Cloudfront) and SLI/SLO fundamentals</dd>
+              <dt>Application</dt><dd><p>I now set up tests, CI checks and branch protection before writing features, a habit I will bring to team projects and my placement.</p></dd>
+              <dt>Next step</dt><dd><p>Deepen my infrastructure-as-code skills and set up alerting tied to my SLOs.</p></dd>
+            </dl>
+            <div class="tags"><span class="tag grey">Eslint</span><span class="tag grey">Playwright &amp; Cucumber</span><span class="tag grey">GitHub Actions</span><span class="tag grey">VS Code</span><span class="tag grey">Docker</span><span class="tag grey">Node.js</span><span class="tag grey">AWS</span></div>
+            <div class="links"><a href="https://github.com/mcardlejenna4-cmd/my-astro-project">Astro Recipe Blog code on GitHub →</a></div>
+          </article>
+
+          <article class="card">
+            <h3>Verbose Fetch</h3>
+            <p class="meta">Computer Organisation Module · October 2026 · Team of 4</p>
+            <dl>
+              <dt>Situation</dt><dd>This is a Java hardware inspector CLI application that gathers, analyzes, and displays system specifications and CPU data on Linux systems.</dd>
+              <dt>My role</dt><dd>Wrote Java programs to do the following: List all PCI devices and display them both alphabetically and numerically (by bus, device, function), Display the speedup of a processor heavy task when run on 1, 2, 4 and more threads and compares that with the expected speedup in accordance with Amdahl's law, Reports the number of CPU cores and the processor model and displays the load per core over a one second period.</dd>
+              <dt>Learning</dt><dd>Linux command line, distributing workload among teammates based on strengths.</dd>
+              <dt>Application</dt><dd><p>Splitting the work by strengths let our team of four deliver more than any of us could alone; I used the same approach at the Tines hackathon.</p></dd>
+              <dt>Next step</dt><dd><p>Learn C and embedded programming, building on my interest in how hardware really works.</p></dd>
+            </dl>
+            <div class="tags"><span class="tag grey">Java</span><span class="tag grey">Linux terminal</span></div>
+            <div class="links"><a href="https://github.com/lucacelee/vfetch">Verbose Fetch code on GitHub →</a></div>
+          </article>
+
+          <article class="card">
+            <h3 id="tines-title">Food Bank Volunteer Tool · Tines × ISE Hackathon</h3>
+            <p class="meta">Hackathon · 2 December 2026 · Team of 4 · <strong>Most Innovative award</strong></p>
+            <dl>
+              <dt>Situation</dt><dd>A one-day hackathon judged by Tines and ISE staff. We built a tool to help a food bank manage food parcels and volunteer rotas.</dd>
+              <dt>My role</dt><dd>I built the rota feature for volunteers who aren't confident with technology and write their hours on a whiteboard. At the end of the week the coordinator photographs the board and the tool reads it. Anything ambiguous in the handwriting or wording goes straight to the coordinator to verify before it's saved.</dd>
+              <dt>Learning</dt><dd><p>Design for the people who will actually use the tool, keep a human checking AI output, and scope tightly to finish in a single day.</p></dd>
+              <dt>Application</dt><dd><p>I now start projects by asking who the user is and where automation could fail, and I will keep a human in the loop on any AI feature I build.</p></dd>
+              <dt>Next step</dt><dd><p>Test my designs with real users and learn to measure how reliable AI output is.</p></dd>
+            </dl>
+            <figure>
+              <img src="FoodBankRota.png" alt="The food bank rota page titled This weekend at the food bank, with an In short summary of short-staffed shifts and a Read the whiteboard section for uploading a photo of the volunteer whiteboard" loading="lazy">
+              <figcaption>My feature: the coordinator uploads a photo of the whiteboard and checks anything unclear before it’s saved.</figcaption>
+            </figure>
+            <figure>
+              <img src="FoodBankUX.png" alt="The Food parcels page with Saturday, Sunday and Wednesday tabs, a collection progress bar, and parcel cards such as F-101 Family, Halal, each with a Packed button" loading="lazy">
+              <figcaption>The team’s food parcel tracker for packing and collection.</figcaption>
+            </figure>
+            <figure>
+              <img src="Tines-cert.jpeg" alt="Tines × ISE Innovation Challenge certificate for Most innovative, For the idea nobody else in the room saw coming, awarded to Fionn Moulds and also Jenna, Helena and Joseph, dated 2 December 2026" loading="lazy">
+              <figcaption>Our Most Innovative certificate, judged by Conor and Eoghan of Tines with ISE staff.</figcaption>
+            </figure>
+          </article>
+
+          <article class="card">
+            <h3>This portfolio website</h3>
+            <p class="meta">Careers module · November 2026 · Solo</p>
+            <dl>
+              <dt>Situation</dt><dd>A responsive personal website built with HTML and CSS and hosted for free on GitHub Pages.</dd>
+              <dt>My role</dt><dd>Designed the layout, wrote the content, customised the code and deployed it.</dd>
+              <dt>Learning</dt><dd>How HTML structure and CSS layout work, responsive design for mobile, and deploying a site with Git.</dd>
+              <dt>Application</dt><dd><p>This site anchors my CV and LinkedIn, and I will keep it updated with new projects as I apply for my June 2027 placement.</p></dd>
+              <dt>Next step</dt><dd><p>Learn JavaScript to add interactivity, and test the site more thoroughly for accessibility.</p></dd>
+            </dl>
+            <div class="tags"><span class="tag grey">HTML</span><span class="tag grey">CSS</span><span class="tag grey">GitHub Pages</span></div>
+            <div class="links"><a href="https://github.com/mcardlejenna4-cmd/mcardlejenna4-cmd.github.io">Portfolio code on GitHub →</a></div>
+          </article>
+
+          <article class="card">
+            <h3>Boot.dev Python Course</h3>
+            <p class="meta">Online course · 2026 · In progress</p>
+            <dl>
+              <dt>Situation</dt><dd>I, like many others, learned Python as my first coding language. I used boot.dev because I found the interactive learning style really worked for me.</dd>
+              <dt>Learning</dt><dd><p>Python fundamentals so far: variables, functions, scope, comparisons, loops, and testing and debugging, practised through hands-on exercises.</p></dd>
+              <dt>Application</dt><dd><p>Python gave me the programming foundations to catch up in ISE, having had no Computer Science at secondary school.</p></dd>
+              <dt>Next step</dt><dd><p>Finish the remaining chapters (Lists, Dictionaries, Sets, Errors, Type Hints, Practice and the final Quiz), then use Python in a project of my own, such as a script that automates a repetitive task.</p></dd>
+            </dl>
+            <figure>
+              <img src="bootdev-dashboard.png" alt="Boot.dev Learn Python for Beginners progress dashboard: chapters 1 to 7 (Introduction, Variables, Functions, Scope, Testing and Debugging, Computing, Comparisons) complete, Loops 11 of 14 lessons done, and chapters 9 to 15 (Lists through Quiz) not yet started" loading="lazy">
+              <figcaption>My Boot.dev progress: seven chapters complete and Loops well under way, with Lists, Dictionaries and the rest still to go.</figcaption>
+            </figure>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="workshops-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Workshops &amp; training</p>
+          <h2 id="workshops-title">Other development activities</h2>
+        </div>
+        <article class="card">
+          <p class="meta">Workshop · November 2026</p>
+          <h3>LinkedIn Starter Workshop with Michelle Gallagher</h3>
+          <div class="grid-2">
+            <dl>
+              <dt>Situation</dt><dd>A workshop for my ISE class, run by Michelle Gallagher, who leads industry engagement for iBio (Immersive Bioscience &amp; Biotherapeutics) at UL.</dd>
+              <dt>Learning</dt><dd>How to set up a LinkedIn profile and connect with people I know. I also learned to reach out to people after meeting them, because your connections are your biggest asset.</dd>
+              <dt>Application</dt><dd><p>I built my LinkedIn profile, linked it from my CV and this site, and now connect with speakers after industry talks.</p></dd>
+              <dt>Next step</dt><dd><p>Post about my projects and the hackathon to build a visible professional presence.</p></dd>
+            </dl>
+            <div>
+              <figure>
+                <img src="linkedin-workshop.jpg" alt="Michelle Gallagher presenting to the ISE class beside a slide titled What we will cover: Build, Connect, Contribute, Protect, with students working on LinkedIn on their laptops" loading="lazy">
+                <figcaption>Michelle Gallagher’s LinkedIn workshop: “Start small. Be accurate. Be yourself. Build steadily.”</figcaption>
+              </figure>
+              <figure>
+                <img src="MichelleGallagher.png" alt="Michelle Gallagher's LinkedIn profile header: Leading Business Partnerships and Industry Engagement for iBio, University of Limerick" loading="lazy">
+                <figcaption>Michelle Gallagher’s LinkedIn profile.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+    <nav class="container pager" aria-label="Previous and next page">
+      <a class="prev" href="beyond-the-classroom.html"><span>← Previous</span>Beyond the Classroom</a>
+      <a class="next" href="where-next.html"><span>Next →</span>Where Am I Going Next?</a>
+    </nav>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p><strong>Jenna McArdle</strong> · Immersive Software Engineering, University of Limerick</p>
+        <p class="small">Seeking a software engineering placement from June 2027 · © <span id="year">2026</span></p>
+      </div>
+      <ul class="footer-links" aria-label="Contact and links">
+        <li><a href="https://www.linkedin.com/in/jenna-mcardle-ise">LinkedIn</a></li>
+        <li><a href="mailto:mcardlejenna4@gmail.com">mcardlejenna4@gmail.com</a></li>
+        <li><a href="https://github.com/mcardlejenna4-cmd">GitHub</a></li>
+        <li><a href="cv.pdf" download="Jenna-McArdle-CV.pdf">Download CV (PDF)</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

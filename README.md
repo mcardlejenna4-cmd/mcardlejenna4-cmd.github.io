@@ -6,15 +6,17 @@ My personal portfolio website. I'm a first-year Immersive Software Engineering s
 
 ## About the site
 
-The site is written in plain HTML and CSS, with no frameworks or build tools, and is hosted on GitHub Pages. It includes:
+The site is written in plain HTML and CSS, with no frameworks or build tools, and is hosted on GitHub Pages. It has seven pages, one per portfolio section, linked by a tab bar at the top of every page:
 
-- **About me:** who I am as an engineer and what I want from a placement
-- **Skills:** languages, tools and professional skills
-- **Projects:** things I've built, with links to the code
-- **Experience:** jobs, clubs and extra-curriculars
-- **Industry engagement:** talks and online courses
-- **Goals:** what I want to achieve on placement
-- **CV:** an online HTML version of my CV, with an option to download it as a PDF
+1. **About Me** (homepage): photo, bio, key skills, career interests, CV and contact details
+2. **Learn More:** my professional identity, strengths and values
+3. **What I Learned From Others:** reflections on guest speakers and industry talks
+4. **Professional & Industry Engagement:** Career Connect and employer interactions
+5. **Beyond the Classroom:** volunteering and societies
+6. **How I Developed This Year:** Library Skills Programme, Assignment Toolkit, projects and training
+7. **Where Am I Going Next?:** my 12-month development plan and reading list
+
+There is also an online HTML version of my CV (with a PDF download).
 
 ## Accessibility and performance
 
@@ -28,18 +30,30 @@ Accessibility features include:
 - An HTML version of the CV, so visitors don't have to open a PDF. The PDF is still available, and its links say clearly that they open a PDF file.
 - Text colours chosen to pass contrast checks
 - Proper heading structure, so screen readers can jump between sections
-- A "Skip to CV" link and visible focus outlines for keyboard users
-- A responsive layout that works on phones
-- A print style on the CV page, so only the CV is printed
+- A "Skip to main content" link and visible focus outlines for keyboard users
+- The current page is marked in the tab bar with `aria-current="page"`
+- A responsive layout that works on phones; the tabs collapse into a menu button
+- A print stylesheet, so every page prints cleanly to PDF (navigation hidden, link URLs shown, images not split across pages)
 
 ## Project structure
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The main portfolio page |
+| `index.html` | 1. About Me (homepage) |
+| `learn-more.html` | 2. Learn More |
+| `learned-from-others.html` | 3. What I Learned From Others |
+| `professional-industry.html` | 4. Professional & Industry Engagement |
+| `beyond-the-classroom.html` | 5. Beyond the Classroom |
+| `how-i-developed.html` | 6. How I Developed This Year |
+| `where-next.html` | 7. Where Am I Going Next? |
 | `cv.html` | Online version of my CV |
 | `cv.pdf` | PDF version of my CV |
+| `css/styles.css` | One shared stylesheet for every page (including print styles) |
+| `js/nav.js` | Mobile menu toggle |
 | `headshot.jpeg` | Profile photo |
+| `*.jpeg`, `*.jpg`, `*.png` | Evidence photos, certificates and screenshots, kept in the main folder alongside the pages |
+
+The header, tab bar and footer are the same on every page. If you change one, change them all.
 
 ## Running it locally
 
