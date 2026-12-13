@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!--
+  Jenna McArdle — Careers Lab portfolio.
+  Shared styles: css/styles.css · Mobile menu: js/nav.js
+  The header, tabs and footer are identical on every page; if you change one, change them all.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn More | Jenna McArdle</title>
+  <meta name="description" content="Jenna McArdle's professional identity, strengths and the three values that guide how she works.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/nav.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a href="index.html" class="logo">Jenna McArdle<span class="mono">// Software Engineering</span></a>
+        <div class="header-actions">
+          <a class="linkedin-link" href="https://www.linkedin.com/in/jenna-mcardle-ise"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg><span>LinkedIn<span class="label-long"> profile</span></span></a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-tabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        </div>
+      </div>
+      <nav class="tabs" id="site-tabs" aria-label="Portfolio sections">
+        <ul>
+          <li><a href="index.html">About Me</a></li>
+          <li><a href="learn-more.html" aria-current="page">Learn More</a></li>
+          <li><a href="learned-from-others.html">What I Learned From Others</a></li>
+          <li><a href="professional-industry.html">Professional &amp; Industry Engagement</a></li>
+          <li><a href="beyond-the-classroom.html">Beyond the Classroom</a></li>
+          <li><a href="how-i-developed.html">How I Developed This Year</a></li>
+          <li><a href="where-next.html">Where Am I Going Next?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <header class="page-head">
+      <div class="container">
+        <p class="eyebrow">// 02 · Learn more</p>
+        <h1>My professional identity &amp; values</h1>
+         <p>
+          I'm a software engineering student at UL, building a broad foundation by learning as much as I can and trying as many areas of tech as possible. I'm driven by curiosity and by the goal of becoming a versatile engineer who can solve real problems for real people, wherever that takes me.
+        </p>
+     </div>
+    </header>
+
+    <section class="block" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Strengths</p>
+          <h2 id="work-title">How I work</h2>
+        </div>
+        <div class="prose">
+          <p>I work meticulously: I like structured plans, clean code and consistency across a codebase. I enjoy working in teams and I’m a strong communicator, partly because I’m never afraid to ask questions. I care about user experience and want to make technology as seamless as possible, so that people of all abilities can use it. </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Values</p>
+          <h2 id="values-title">Three values that guide me</h2>
+          <p>Each value below is supported by an example from my teamwork, projects or personal life.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <p class="value-num">VALUE 01</p>
+            <h3>Commitment</h3>
+          <p>
+           Commitment matters to me because real progress comes from showing up consistently, not just when it's easy. Over twelve years of 5am swim training taught me to push through setbacks. I bring that reliability to teamwork: on our four-person Verbose Fetch project, I took ownership of the PCI-device listing and multithreading benchmark, and my team could count on them being done. On placement, I want to see work through from first commit to release.
+         </p>
+          </article>
+          <article class="card">
+            <p class="value-num">VALUE 02</p>
+            <h3>Empathy</h3>
+          <p>
+          Empathy matters to me because good technology starts with understanding the people who use it. Volunteering at the UL Commuter Hub, I support students who, like me, travel long distances, listening to their challenges and helping them feel part of campus life. In teams, I listen first and make sure every voice is heard. It's why I care about accessibility and UX: I want to build software, including financial tools, that works for everyone.
+          </p>  
+          </article>
+          <article class="card">
+            <p class="value-num">VALUE 03</p>
+            <h3>Adaptability</h3>
+            <p>
+            Adaptability matters to me because technology never stands still. I started ISE with no computing background, as my school didn't offer Computer Science, so I left my job to focus on study, asked questions and put in extra hours to catch up. On my Astro blog project, when static deployment no longer fit, I switched to server-side rendering and documented why in an ADR. That openness will help me explore areas like fintech and microelectronics.
+           </p>  
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="experiences-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Experiences</p>
+          <h2 id="experiences-title">Where my values come from</h2>
+          <p>Here are just a few of the part time jobs I've had, clubs I'm a part of and extra-curriculars I've been involved in.</p>
+        </div>
+        <ul class="timeline">
+          <li>
+            <h3>Sales Team Member · Life Style Sports</h3>
+            <p class="meta">July - September 2026</p>
+            <p>Worked 5 days per week in a busy sports footwear and sports apparel shop — learned to stay calm under pressure and communicate clearly with customers and colleagues.</p>
+          </li>
+          <li>
+            <h3>Swimming</h3>
+            <p class="meta">2013 - present</p>
+            <p>Former competitive swimmer - for over a decade I woke up at 5am five days per week to train before school. I still swim 3 times per week, no longer competitively.</p>
+          </li>
+        </ul>
+             </div>
+    </section>
+
+    <section class="block" aria-labelledby="workshop-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Evidence</p>
+          <h2 id="workshop-title">My Values in Action</h2>
+        </div>
+        <div class="gallery">
+<figure>
+  <img src="values-workshop.png" alt="Workshop slide titled Where UL, industry and ISE meet: a table mapping UL values to Engineers Ireland competencies, the ISE 2025 cohort's values and what each looks like in ISE">
+  <figcaption>In our values workshop we discussed ISE's values and reflected on our own personal values, by going through hypothetical scenarios and deciding what an ISE ambassador would do. It helped me choose commitment, empathy and adaptability because it made me reflect on my own experiences and my motivations, and I concluded that these three values are at the top of my list.</figcaption>
+</figure>
+<figure>
+  <img src="Head-girl.jpeg" alt="Framed Mount Mercy College photograph labelled 2025/2026 Deputy Head Girl Jenna McArdle, showing Jenna in school uniform beside the Head Girl in front of a blossoming tree" loading="lazy">
+  <figcaption>In my final year at Mount Mercy College, I was nominated by my peers and principal as Deputy Head Girl. The role put my values into practice: commitment to creating the Class of 2026 Yearbook, empathy in representing students' concerns to staff, and adaptability in balancing leadership with my Leaving Certificate.</figcaption>
+</figure>
+<figure>
+  <img src="Diograis.jpeg" alt="A round cut-glass award engraved with the M.M.C. crest, the motto Misericordia and Diograis Awards 2026, in a presentation box lined with blue satin" loading="lazy">
+  <figcaption>My school gave me a Diograis Award (2026) for leadership as Deputy Head Girl. I made speeches, organised sixth-year social events including a trip to Limerick, and handled all correspondence for our school yearbook.</figcaption>
+</figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <nav class="container pager" aria-label="Previous and next page">
+      <a class="prev" href="index.html"><span>← Previous</span>About Me</a>
+      <a class="next" href="learned-from-others.html"><span>Next →</span>What I Learned From Others</a>
+    </nav>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p><strong>Jenna McArdle</strong> · Immersive Software Engineering, University of Limerick</p>
+        <p class="small">Seeking a software engineering placement from June 2027 · © <span id="year">2026</span></p>
+      </div>
+      <ul class="footer-links" aria-label="Contact and links">
+        <li><a href="https://www.linkedin.com/in/jenna-mcardle-ise">LinkedIn</a></li>
+        <li><a href="mailto:mcardlejenna4@gmail.com">mcardlejenna4@gmail.com</a></li>
+        <li><a href="https://github.com/mcardlejenna4-cmd">GitHub</a></li>
+        <li><a href="cv.pdf" download="Jenna-McArdle-CV.pdf">Download CV (PDF)</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

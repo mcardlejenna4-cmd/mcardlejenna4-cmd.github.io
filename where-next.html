@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<!--
+  Jenna McArdle — Careers Lab portfolio.
+  Shared styles: css/styles.css · Mobile menu: js/nav.js
+  The header, tabs and footer are identical on every page; if you change one, change them all.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where Am I Going Next? | Jenna McArdle</title>
+  <meta name="description" content="Jenna McArdle's 12-month professional development plan and reading list.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/nav.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a href="index.html" class="logo">Jenna McArdle<span class="mono">// Software Engineering</span></a>
+        <div class="header-actions">
+          <a class="linkedin-link" href="https://www.linkedin.com/in/jenna-mcardle-ise"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg><span>LinkedIn<span class="label-long"> profile</span></span></a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-tabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        </div>
+      </div>
+      <nav class="tabs" id="site-tabs" aria-label="Portfolio sections">
+        <ul>
+          <li><a href="index.html">About Me</a></li>
+          <li><a href="learn-more.html">Learn More</a></li>
+          <li><a href="learned-from-others.html">What I Learned From Others</a></li>
+          <li><a href="professional-industry.html">Professional &amp; Industry Engagement</a></li>
+          <li><a href="beyond-the-classroom.html">Beyond the Classroom</a></li>
+          <li><a href="how-i-developed.html">How I Developed This Year</a></li>
+          <li><a href="where-next.html" aria-current="page">Where Am I Going Next?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <header class="page-head">
+      <div class="container">
+        <p class="eyebrow">// 07 · Where am I going next?</p>
+        <h1>Where am I going next?</h1>
+        <p class="lead">My development plan for the next 12 months, leading up to my placement in June 2027.</p>
+      </div>
+    </header>
+
+    <section class="block" aria-labelledby="identity-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Looking back to look forward</p>
+          <h2 id="identity-title">How my professional identity has evolved</h2>
+        </div>
+        <div class="prose">
+          <p>I want employers to see me as an engineer who learns fast, works well in a team and thinks about the people who use what she builds. This module helped me become that person. Designing a rota tool for volunteers who are not confident with technology taught me to design for real users. Building CI pipelines taught me to value quality over speed. Running a LinkedIn profile and attending industry talks made me more confident presenting myself professionally. What I still need is experience on a real production team, a clearer sense of which area suits me best, and stronger skills in low-level programming.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="goals-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Development plan</p>
+          <h2 id="goals-title">My goals for the next 12 months</h2>
+          <p>Each goal is specific, measurable and has a target date.</p>
+        </div>
+        <div class="table-wrap" role="region" aria-labelledby="goals-title" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Goal</th>
+                <th scope="col">Why it matters</th>
+                <th scope="col">Actions I will take</th>
+                <th scope="col">Target date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1. Be part of a real team<br><span class="goal-desc">Contribute code to a real production codebase and learn professional code review.</span></th>
+                <td>I want to dive into working on production code alongside experienced engineers, because I think its fastest way to learn professional standards.</td>
+                <td>Merge at least five pull requests into the production codebase, review three or more teammates' pull requests, and ask for feedback during placement.</td>
+                <td>September 2027</td>
+              </tr>
+              <tr>
+                <th scope="row">2. Explore new areas<br><span class="goal-desc">Build one small project in each of front-end, back-end and low-level systems to find out where my strengths lie.</span></th>
+                <td>I don't want to specialise too early. Trying several areas now means I can choose future modules and placements based on real experience.</td>
+                <td>Add JavaScript features to this portfolio, finish a Boot.dev back-end course, and complete Part 1 of Nand2Tetris. Publish each one on GitHub.</td>
+                <td>December 2027</td>
+              </tr>
+              <tr>
+                <th scope="row">3. Learn C<br><span class="goal-desc">Finish a personal project in C by April 2027.</span></th>
+                <td>C is the language of embedded systems and microelectronics, the low-level work I enjoy most, and the area companies like Analog Devices work in.</td>
+                <td>Complete the exercises in chapters 1–6 of <cite>The C Programming Language</cite>, build a small system-monitor tool in C, and publish it on GitHub with a README.</td>
+                <td>April 2027</td>
+              </tr>
+              <tr>
+                <th scope="row">4. Give back to my old school<br><span class="goal-desc">Talk to 5th and 6th years at Mount Mercy College about studying ISE and encourage more women into tech.</span></th>
+                <td>As one of eight women in a class of 56, from a school without Computer Science, I want students like me to see tech as an option. It will also build my communication skills.</td>
+                <td>Talk to the 6th years on 21 January and the 5th years on 25 January. Afterwards, write the experience up as a STAR(R) example for residency interviews.</td>
+                <td>21 &amp; 25 January 2027</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="resources-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mono">Reading &amp; resource list</p>
+          <h2 id="resources-title">Resources that will support my development</h2>
+          <p>Books, podcasts, blogs and platforms I'm using or plan to use, and why.</p>
+        </div>
+        <ol class="resources">
+          <li>
+            <img class="res-thumb cover" src="missingReadme.png" alt="Cover of The Missing README: A Guide for the New Software Engineer by Chris Riccomini and Dmitriy Ryaboy" loading="lazy">
+            <div>
+              <a href="https://nostarch.com/missing-readme"><cite>The Missing README</cite></a> by Chris Riccomini &amp; Dmitriy Ryaboy<span class="type">Book</span>
+              <p>A guide to the unwritten rules of working as a new engineer: code review, testing, on-call and working with a manager. It prepares me to contribute confidently to a real team during my placement.</p>
+            </div>
+          </li>
+          <li>
+            <img class="res-thumb" src="embedded.png" alt="Spotify page for the Embedded podcast by Logical Elegance, tagged Careers, Educational and Science, rated 5 stars" loading="lazy">
+            <div>
+              <a href="https://embedded.fm">Embedded.fm</a>, hosted by Elecia &amp; Christopher White<span class="type">Podcast</span>
+              <p>A podcast about embedded engineering careers and projects. It lets me explore firmware and hardware-adjacent roles before my placement, and its career episodes support my CV and networking.</p>
+            </div>
+          </li>
+          <li>
+            <img class="res-thumb" src="nand2Tetris.png" alt="Nand to Tetris projects page listing 12 projects, from Boolean Logic and Memory in Part I: Hardware to Compiler and Operating System in Part II: Software" loading="lazy">
+            <div>
+              <a href="https://www.nand2tetris.org">From Nand to Tetris</a><span class="type">Online course</span>
+              <p>A free, project-based course that builds a working computer from logic gates up to an operating system. It extends what I enjoyed most in Computer Organisation and will test whether low-level systems is where my strengths lie.</p>
+            </div>
+          </li>
+          <li>
+            <img class="res-thumb" src="w3s.png" alt="W3Schools tutorial page on C Structures, with a code example declaring a struct" loading="lazy">
+            <div>
+              <a href="https://www.w3schools.com">W3Schools</a><span class="type">Learning platform</span>
+              <p>A clear, example-led reference for HTML, CSS and JavaScript that I used while building this portfolio. I will use it to learn JavaScript and add interactivity to this site, which supports my goal of exploring front-end development (Goal 2). I also use its C tutorials, such as the one on structures shown here, alongside my C project (Goal 3).</p>
+            </div>
+          </li>
+          <li>
+            <img class="res-thumb" src="bootCourses.png" alt="Boot.dev All Courses catalogue showing courses including Learn C, Learn AI Coding, Learn Memory Management in C and Learn Docker" loading="lazy">
+            <div>
+              <a href="https://www.boot.dev">Boot.dev</a><span class="type">Learning platform</span>
+              <p>The interactive platform where I learned Python, my first programming language. I will continue with its back-end courses to explore back-end development (Goal 2), with the aim of completing one further course before my placement in June 2027.</p>
+            </div>
+          </li>
+          <li>
+            <img class="res-thumb" src="analogDialogue.png" alt="ADI Analog Dialogue homepage with a featured article on signal chains for precision surgical tools" loading="lazy">
+            <div>
+              <a href="https://www.analog.com/en/analog-dialogue.html">Analog Dialogue</a> by Analog Devices<span class="type">Technical magazine</span>
+              <p>ADI's own technical magazine, written by its engineers. Reading it monthly keeps me up to date on where software meets hardware, and on the work of a company I would like to join.</p>
+            </div>
+          </li>
+          <li>
+            <img class="res-thumb cover" src="CProgramming.png" alt="Cover of The C Programming Language, Second Edition, by Brian W. Kernighan and Dennis M. Ritchie" loading="lazy">
+            <div>
+              <strong><cite>The C Programming Language</cite></strong> by Brian W. Kernighan &amp; Dennis M. Ritchie<span class="type">Book</span>
+              <p>The classic, concise introduction to C, written by its creators. I will work through its exercises alongside my C project to build a solid grasp of memory, pointers and how code maps to hardware.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+    <nav class="container pager" aria-label="Previous and next page">
+      <a class="prev" href="how-i-developed.html"><span>← Previous</span>How I Developed This Year</a>
+    </nav>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p><strong>Jenna McArdle</strong> · Immersive Software Engineering, University of Limerick</p>
+        <p class="small">Seeking a software engineering placement from June 2027 · © <span id="year">2026</span></p>
+      </div>
+      <ul class="footer-links" aria-label="Contact and links">
+        <li><a href="https://www.linkedin.com/in/jenna-mcardle-ise">LinkedIn</a></li>
+        <li><a href="mailto:mcardlejenna4@gmail.com">mcardlejenna4@gmail.com</a></li>
+        <li><a href="https://github.com/mcardlejenna4-cmd">GitHub</a></li>
+        <li><a href="cv.pdf" download="Jenna-McArdle-CV.pdf">Download CV (PDF)</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

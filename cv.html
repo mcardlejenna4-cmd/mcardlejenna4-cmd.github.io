@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <!--
-  Online (HTML) version of the CV.
-  If you update cv.pdf, update the matching text on this page too.
+  Jenna McArdle — Careers Lab portfolio.
+  Shared styles: css/styles.css · Mobile menu: js/nav.js
+  The header, tabs and footer are identical on every page; if you change one, change them all.
 -->
 <html lang="en">
 <head>
@@ -9,66 +10,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV | Jenna McArdle</title>
   <meta name="description" content="CV of Jenna McArdle, first-year Immersive Software Engineering student at the University of Limerick seeking a work placement from June 2027.">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-
+  <link rel="stylesheet" href="css/styles.css">
   <style>
-    /* Same colours as index.html */
-    :root {
-      --bg: #fafaf9;
-      --surface: #ffffff;
-      --text: #1c1917;
-      --muted: #57534e;
-      --border: #e7e5e4;
-      --rule: #1c1917;
-      --accent: #7630c6;
-      --radius: 14px;
-      --max: 920px;
-      --mono: "JetBrains Mono", ui-monospace, monospace;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg); color: var(--text); line-height: 1.6; font-size: 16px;
-    }
-    a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
-    a:hover { text-decoration-thickness: 2px; }
-    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    .container { width: min(var(--max), 92%); margin: 0 auto; }
-
-    /* Skip link for keyboard users */
-    .skip {
-      position: absolute; left: -999px; top: 0; background: var(--accent); color: #fff;
-      padding: .6rem 1rem; border-radius: 0 0 8px 0; z-index: 20;
-    }
-    .skip:focus { left: 0; }
-
-    /* Navigation bar */
-    header.nav {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(250,250,249,.88); backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav .container { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 1rem; }
-    .logo { font-weight: 700; color: var(--text); font-size: 1.05rem; text-decoration: none; }
-    .back { font-size: .93rem; font-weight: 500; }
-
-    /* Buttons */
-    .buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.4rem; }
-    .btn {
-      display: inline-flex; align-items: center; gap: .5rem; padding: .75rem 1.25rem; border-radius: 10px;
-      font-weight: 600; font-size: .95rem; border: 1px solid var(--border); background: var(--surface); color: var(--text);
-      text-decoration: none; transition: transform .15s, box-shadow .15s;
-    }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.07); }
-    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
-
-    /* CV layout */
-    main { padding: 56px 0 72px; }
-    .cv { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.4rem, 4vw, 3rem); }
+    /* CV-specific styles (shared header, footer, buttons and colours come from css/styles.css) */
+    :root { --rule: #1c1917; }
+    .cv-wrap { width: min(920px, 92%); }
+    #main { padding: 48px 0 64px; }
+    .cv { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.4rem, 4vw, 3rem); font-size: 1rem; line-height: 1.6; }
+    .cv a:not(.btn) { text-decoration: underline; }
+    .cv .buttons { margin-top: 1.4rem; }
 
     .cv-head { padding-bottom: 1.6rem; }
     .cv-head h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.05; letter-spacing: -.03em; font-weight: 700; }
@@ -102,9 +55,6 @@
     .skills { display: grid; grid-template-columns: 11rem 1fr; gap: .3rem 1.2rem; }
     .skills dt { font-weight: 700; }
 
-    footer { padding: 2rem 0; text-align: center; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--border); }
-
-    /* ===== Mobile layout ===== */
     @media (max-width: 680px) {
       .cv section { grid-template-columns: 1fr; gap: .8rem; }
       .skills { grid-template-columns: 1fr; gap: 0; }
@@ -113,26 +63,45 @@
 
     /* Print just the CV */
     @media print {
-      header.nav, .buttons, footer, .skip { display: none; }
-      body { background: #fff; font-size: 10.5pt; }
-      main { padding: 0; }
-      .cv { border: 0; padding: 0; }
-      .cv section { break-inside: avoid; }
+      .site-header, .site-footer, .cv .buttons { display: none !important; }
+      body { font-size: 10.5pt; }
+      #main { padding: 0; }
+      .cv { border: 0; padding: 0; font-size: 10.5pt; }
+      .cv .entry, .cv .skills, .cv section > p, .cv section > ul.points { break-inside: avoid; }
+      .cv h2 { break-after: avoid; }
+      .cv a::after { content: none !important; }
     }
   </style>
+  <script src="js/nav.js"></script>
 </head>
 <body>
-  <a class="skip" href="#cv">Skip to CV</a>
+  <a class="skip" href="#main">Skip to main content</a>
 
-  <header class="nav">
+  <header class="site-header">
     <div class="container">
-      <a href="index.html" class="logo">Jenna McArdle</a>
-      <a href="index.html" class="back">← Back to portfolio</a>
+      <div class="header-top">
+        <a href="index.html" class="logo">Jenna McArdle<span class="mono">// Software Engineering</span></a>
+        <div class="header-actions">
+          <a class="linkedin-link" href="https://www.linkedin.com/in/jenna-mcardle-ise"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg><span>LinkedIn<span class="label-long"> profile</span></span></a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-tabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+        </div>
+      </div>
+      <nav class="tabs" id="site-tabs" aria-label="Portfolio sections">
+        <ul>
+          <li><a href="index.html">About Me</a></li>
+          <li><a href="learn-more.html">Learn More</a></li>
+          <li><a href="learned-from-others.html">What I Learned From Others</a></li>
+          <li><a href="professional-industry.html">Professional &amp; Industry Engagement</a></li>
+          <li><a href="beyond-the-classroom.html">Beyond the Classroom</a></li>
+          <li><a href="how-i-developed.html">How I Developed This Year</a></li>
+          <li><a href="where-next.html">Where Am I Going Next?</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main id="cv">
-    <div class="container">
+  <main id="main" tabindex="-1">
+    <div class="container cv-wrap">
       <article class="cv">
         <header class="cv-head">
           <h1>Jenna McArdle</h1>
@@ -299,7 +268,7 @@
           <ul class="points">
             <li><strong>Swimming:</strong> Competitive swimmer for over a decade, training up to 15 hours a week from 5am. Youngest ever female winner of the 2023 Cork Lee Swim; represented Munster at the 2023 Irish Senior Schools Interprovincials.</li>
             <li><strong>Industry engagement:</strong> Attended "50 Years of Analog Devices" talk (Sept 2026).</li>
-            <li><strong>Courses:</strong> Completed Boot.dev Python course.</li>
+            <li><strong>Courses:</strong> Boot.dev <em>Learn Python for Beginners</em> (in progress, 7 of 15 chapters complete).</li>
             <li><strong>Languages:</strong> English (native), Irish (fluent), French (advanced).</li>
             <li><strong>Societies:</strong> Member of Cumann Gaelach UL (Irish language society) and Women in STEM UL.</li>
             <li><strong>Interests:</strong> Fintech, microelectronics, accessible UI/UX, guitar.</li>
@@ -309,10 +278,20 @@
     </div>
   </main>
 
-  <footer>
-    <div class="container">© <span id="year"></span> Jenna McArdle · <a href="index.html">Back to portfolio</a></div>
-  </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p><strong>Jenna McArdle</strong> · Immersive Software Engineering, University of Limerick</p>
+        <p class="small">Seeking a software engineering placement from June 2027 · © <span id="year">2026</span></p>
+      </div>
+      <ul class="footer-links" aria-label="Contact and links">
+        <li><a href="https://www.linkedin.com/in/jenna-mcardle-ise">LinkedIn</a></li>
+        <li><a href="mailto:mcardlejenna4@gmail.com">mcardlejenna4@gmail.com</a></li>
+        <li><a href="https://github.com/mcardlejenna4-cmd">GitHub</a></li>
+        <li><a href="cv.pdf" download="Jenna-McArdle-CV.pdf">Download CV (PDF)</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>
