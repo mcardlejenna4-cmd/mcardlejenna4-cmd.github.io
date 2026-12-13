@@ -12,7 +12,7 @@
   <meta name="description" content="Portfolio of Jenna McArdle, first-year Immersive Software Engineering student at the University of Limerick seeking a work placement from June 2027.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/nav.js"></script>
 </head>
@@ -44,9 +44,11 @@
 
   <main id="main" tabindex="-1">
 
-    <section class="hero" aria-labelledby="page-title">
-      <div class="container">
-        <div>
+    <section class="hero hero-split" aria-labelledby="page-title">
+        <div class="hero-photo">
+          <img src="headshot.jpeg" alt="Professional headshot of Jenna McArdle" width="320" height="320">
+        </div>
+        <div class="hero-panel">
           <p class="status">Seeking a work placement · June 2027</p>
           <p class="eyebrow">// Immersive Software Engineering · 1st Year Undergrad</p>
           <h1 id="page-title">Hi, I'm Jenna.<br>Nice to meet you.</h1>
@@ -57,28 +59,21 @@
             <a class="btn" href="https://www.linkedin.com/in/jenna-mcardle-ise"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
             <a class="btn" href="https://github.com/mcardlejenna4-cmd"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg>GitHub</a>
           </div>
+          <div class="hero-arrow" aria-hidden="true">
+            <svg width="90" height="70" viewBox="0 0 90 70" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M84 64 C 62 67, 44 58, 50 46 C 56 35, 71 43, 63 51 C 52 61, 22 46, 11 9"/><path d="M6 19 L11 8 L20 15"/></svg>
+            <span>start here</span>
+          </div>
         </div>
-        <div class="photo">
-          <img src="headshot.jpeg" alt="Professional headshot of Jenna McArdle" width="320" height="320">
-        </div>
-      </div>
     </section>
 
     <section class="block" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="mono">01 / About me</p>
-          <h2 id="about-title">Who I am as an engineer</h2>
-        </div>
-        <div class="about">
-          <div class="prose">
-            <p>My interest in software came later than it did for many of my classmates. I’ve always been the one who’s “good with technology”, but my interest in building things only started in my late teens, when friends showed me how accessible software engineering really is. Little by little, I discovered tools like GitHub and VS Code, and learning platforms like W3Schools and boot.dev, and I realised that software isn’t reserved for a select few. Anyone can create with technology. In fact, I think it’s one of the greatest outlets for creativity today. I chose an immersive programme because I believe in learning by doing. The fastest way to learn French is to go to France, so why should software be any different? I’d rather be thrown into the world of software engineering head first and learn along the way.</p>
-            <p>
-             I came to Immersive Software Engineering at UL without having studied Computer Science in school, and I've closed that gap through commitment, including leaving my job to focus fully on my studies.
-            Outside the classroom, I volunteer with the UL Commuter Hub, take an active part in the Women in STEM society, and was selected for the Enactus UL social entrepreneurship programme, because I want to build technology that makes a real difference to people.
-            </p>
+      <div class="container about-split">
+        <div>
+          <div class="section-head">
+            <p class="mono">01 / About me</p>
+            <h2 id="about-title">Who I am as an engineer</h2>
           </div>
-          <ul class="facts card">
+          <ul class="facts">
             <li><span>Studying</span>BSc/MSc Immersive Software Engineering, University of Limerick</li>
             <li><span>Year</span>1st year · 2026-2027</li>
             <li><span>Based in</span>Limerick, Ireland</li>
@@ -86,34 +81,41 @@
             <li><span>Outside tech</span>Swimming, guitar, language learning (spoken languages)</li>
           </ul>
         </div>
+          <div class="prose">
+            <p>My interest in software came later than it did for many of my classmates. I’ve always been the one who’s “good with technology”, but my interest in building things only started in my late teens, when friends showed me how accessible software engineering really is. Little by little, I discovered tools like GitHub and VS Code, and learning platforms like W3Schools and boot.dev, and I realised that software isn’t reserved for a select few. Anyone can create with technology. In fact, I think it’s one of the greatest outlets for creativity today. I chose an immersive programme because I believe in learning by doing. The fastest way to learn French is to go to France, so why should software be any different? I’d rather be thrown into the world of software engineering head first and learn along the way.</p>
+            <p>
+             I came to Immersive Software Engineering at UL without having studied Computer Science in school, and I've closed that gap through commitment, including leaving my job to focus fully on my studies.
+            Outside the classroom, I volunteer with the UL Commuter Hub, take an active part in the Women in STEM society, and was selected for the Enactus UL social entrepreneurship programme, because I want to build technology that makes a real difference to people.
+            </p>
+          </div>
       </div>
     </section>
 
-    <section class="block" id="skills" aria-labelledby="skills-title">
+    <section class="block band-dark" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <div class="section-head">
           <p class="mono">02 / Key skills</p>
           <h2 id="skills-title">What I can bring to a team</h2>
           <p>Here are my current skills.</p>
         </div>
-        <div class="grid-3">
-          <div class="card">
-            <h3>Languages</h3>
-            <div class="tags">
+        <div class="skill-cards">
+          <div class="skill-card lavender">
+            <div class="skill-head"><h3>Languages</h3><span class="dot" aria-hidden="true"></span></div>
+            <div class="skill-body tags">
               <span class="tag">Python</span><span class="tag">Java</span>
               <span class="tag grey">C — learning</span>
             </div>
           </div>
-          <div class="card">
-            <h3>Tools</h3>
-            <div class="tags">
+          <div class="skill-card warm">
+            <div class="skill-head"><h3>Tools</h3><span class="dot" aria-hidden="true"></span></div>
+            <div class="skill-body tags">
               <span class="tag">Git &amp; GitHub</span><span class="tag">VS Code</span><span class="tag">Linux &amp; Powershell terminal</span><span class="tag">Intellij</span>
               <span class="tag grey">AWS — learning</span>
             </div>
           </div>
-          <div class="card">
-            <h3>Professional skills</h3>
-            <div class="tags">
+          <div class="skill-card sage">
+            <div class="skill-head"><h3>Professional skills</h3><span class="dot" aria-hidden="true"></span></div>
+            <div class="skill-body tags">
               <span class="tag">Teamwork</span><span class="tag">Presenting</span><span class="tag">Problem solving</span><span class="tag">Time management</span><span class="tag">Communication</span>
             </div>
           </div>
@@ -121,8 +123,25 @@
       </div>
     </section>
 
-    <section class="block" id="interests" aria-labelledby="interests-title">
+    <section class="block" id="chapters" aria-labelledby="chapters-title">
       <div class="container">
+        <div class="section-head">
+          <h2 id="chapters-title">The portfolio, in order</h2>
+          <p>Read it front to back, or jump to any chapter.</p>
+        </div>
+        <ol class="chapters">
+          <li><a class="chapter" href="learn-more.html"><span class="chapter-num">02</span><span class="chapter-name">Learn More</span></a></li>
+          <li><a class="chapter" href="learned-from-others.html"><span class="chapter-num">03</span><span class="chapter-name">What I Learned From Others</span></a></li>
+          <li><a class="chapter" href="professional-industry.html"><span class="chapter-num">04</span><span class="chapter-name">Professional &amp; Industry Engagement</span></a></li>
+          <li><a class="chapter" href="beyond-the-classroom.html"><span class="chapter-num">05</span><span class="chapter-name">Beyond the Classroom</span></a></li>
+          <li><a class="chapter" href="how-i-developed.html"><span class="chapter-num">06</span><span class="chapter-name">How I Developed This Year</span></a></li>
+          <li><a class="chapter" href="where-next.html"><span class="chapter-num">07</span><span class="chapter-name">Where Am I Going Next?</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="interests" aria-labelledby="interests-title">
+      <div class="container split">
         <div class="section-head">
           <p class="mono">03 / Career interests</p>
           <h2 id="interests-title">Where I want to go</h2>
@@ -133,8 +152,8 @@
       </div>
     </section>
 
-    <section class="block" id="contact" aria-labelledby="contact-title">
-      <div class="container">
+    <section class="block band-blush" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-split">
         <div class="section-head">
           <p class="mono">04 / Contact</p>
           <h2 id="contact-title">Let's talk</h2>
